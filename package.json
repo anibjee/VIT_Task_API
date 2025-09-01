@@ -1,0 +1,25 @@
+{
+  "name": "vit-bfhl-api",
+  "version": "1.0.0",
+  "description": "VIT Full Stack Assignment - BFHL REST API",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "echo 'Build complete. Run npm start to launch the server.'",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "rest-api",
+    "node.js",
+    "express",
+    "vit"
+  ],
+  "author": "Student",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  }
+}
